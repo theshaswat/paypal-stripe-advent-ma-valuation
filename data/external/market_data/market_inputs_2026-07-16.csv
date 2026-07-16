@@ -1,0 +1,15 @@
+input,value,unit,source,used_in
+10y_treasury_yield,4.58,%,U.S. Treasury daily yield curve (2026-07-16),WACC — risk-free rate
+equity_risk_premium,4.50,%,Assumption — long-run U.S. ERP convention,WACC — cost of equity
+beta_pypl,1.33,x,stockanalysis.com (2026-07-16),WACC — cost of equity
+company_specific_premium,0.50,%,Analyst judgment — standalone execution/regulatory overhang,WACC — cost of equity
+pretax_cost_of_debt,4.50,%,Assumption — investment-grade payments issuer at current curve,WACC — cost of debt
+tax_rate,20.0,%,Assumption — consistent with PayPal non-GAAP effective-rate guidance,WACC and DCF
+pypl_price,57.36,USD,stockanalysis.com (2026-07-16 ~12:45pm ET),Current price; E/D weighting
+pypl_market_cap,50.59,USD B,stockanalysis.com (2026-07-16),WACC — equity weight
+pypl_total_debt,11.6,USD B,PayPal Q1 2026 earnings release (period ended 2026-03-31),WACC — debt weight; sources & uses
+pypl_unaffected_close_2026_07_14,47.37,USD,stockanalysis.com,Premium baseline (pre-news close)
+pypl_close_2026_07_15,55.52,USD,stockanalysis.com,Market-reaction analysis (+17.2% day 1)
+pypl_52w_low,38.46,USD,stockanalysis.com (2026-07-16),Context
+pypl_52w_high,79.50,USD,stockanalysis.com (2026-07-16),Context
+eurusd,1.1435,x,ECB reference rate (2026-07-16),Adyen comp conversion to USD

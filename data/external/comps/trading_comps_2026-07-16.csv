@@ -1,0 +1,6 @@
+company,ticker,price,market_cap_usd_b,ev_usd_b,ttm_revenue_usd_b,ttm_ebitda_usd_b,ev_ebitda,ev_revenue,pe_ttm,pe_fwd,revenue_growth_yoy_pct,note
+Block Inc,XYZ,81.00,48.66,49.83,24.48,1.58,31.6,2.04,62.1,19.6,2.3,
+Fiserv Inc,FI,50.94,27.16,55.42,21.09,8.37,6.6,2.63,8.5,6.2,1.9,EBITDA has +-3% uncertainty band vs alternate site figure of 8.60B
+Global Payments Inc,GPN,79.72,21.81,39.47,8.86,3.92,10.1,4.46,30.9,5.5,14.7,growth figure is inorganic post-Worldpay consolidation; FY25 organic revenue actually declined -0.39%
+Adyen NV,ADYEN.AS,976.75,31.48,19.38,2.72,1.43,13.5,7.13,25.9,,17.9,USD-converted at EUR/USD 1.1435 (2026-07-16); EUR figures: price EUR854.00 mcap EUR27.53B EV EUR16.95B rev EUR2.38B EBITDA ~EUR1.25B
+PayPal Holdings,PYPL,57.35,50.59,51.30,33.73,6.57,7.8,1.52,10.4,10.2,5.8,shown for context only - not a peer average input

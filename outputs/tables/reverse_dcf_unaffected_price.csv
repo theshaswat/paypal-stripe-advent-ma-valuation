@@ -1,0 +1,4 @@
+lever,base_case,implied_by_$47.37,held_fixed
+Discount rate (WACC),9.67%,16.87%,"base-case growth/margin path, 2.5% terminal growth"
+"Revenue growth (constant, 5yr)",3.5-4.5%/yr,-11.6%/yr,"base margin path, 9.67% WACC, 2.5% terminal growth"
+Terminal non-GAAP op. margin,19.5%,8.0%,"base growth path, 9.67% WACC, 2.5% terminal growth"

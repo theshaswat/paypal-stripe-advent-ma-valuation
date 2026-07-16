@@ -1,0 +1,5 @@
+period,period_type,revenue_m,gaap_op_income_m,gaap_net_income_m,nongaap_op_income_m,nongaap_net_income_m,gaap_diluted_eps,nongaap_diluted_eps,diluted_shares_m,operating_cf_m,capex_m,fcf_m,adj_fcf_m
+FY2023,annual,29771,5028,4246,5121,4240,3.84,3.83,1107,4843,623,4220,4554
+FY2024,annual,31797,5325,4147,5838,4835,3.99,4.65,1039,7450,683,6767,6634
+FY2025,annual,33172,6065,5233,6378,5142,5.41,5.31,968,6416,852,5564,6411
+Q1_2026,quarterly,8353,1488,1113,1541,1234,1.21,1.34,920,1134,231,903,1720

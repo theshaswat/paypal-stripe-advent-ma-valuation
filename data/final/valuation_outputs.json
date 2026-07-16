@@ -1,0 +1,184 @@
+{
+  "assumptions": {
+    "base_revenue_m": "33172",
+    "base_margin": 0.192270589653925,
+    "tax_rate": 0.2,
+    "capex_pct_rev": 0.025684312070420837,
+    "da_pct_rev": 0.03,
+    "risk_free_rate": 0.0458,
+    "beta": 1.33,
+    "erp": 0.045,
+    "cost_of_equity": 0.11065,
+    "pretax_cost_of_debt": 0.045,
+    "after_tax_cost_of_debt": 0.036,
+    "e_weight": 0.8135048231511254,
+    "d_weight": 0.1864951768488746,
+    "wacc": 0.09672813504823151,
+    "terminal_growth": 0.025,
+    "exit_multiple": 9.0,
+    "diluted_shares_m": 890.0,
+    "net_cash_m": 1900.0,
+    "current_debt_m": 11600.0,
+    "current_cash_inv_m": 13500.0
+  },
+  "dcf_results": {
+    "bear": {
+      "pv_fcf_m": 19978.342011896904,
+      "pv_tv_m": 43849.87963575781,
+      "ev_m": 63828.22164765472,
+      "equity_value_m": 65728.22164765472,
+      "value_per_share": 73.8519344355671,
+      "tv_pct_of_ev": 0.6869982979914185
+    },
+    "base": {
+      "pv_fcf_m": 22620.01240314103,
+      "pv_tv_m": 58831.46214640075,
+      "ev_m": 81451.47454954177,
+      "equity_value_m": 83351.47454954177,
+      "value_per_share": 93.65334219049637,
+      "tv_pct_of_ev": 0.7222884849140122
+    },
+    "bull": {
+      "pv_fcf_m": 24486.728027797733,
+      "pv_tv_m": 72344.49463770905,
+      "ev_m": 96831.2226655068,
+      "equity_value_m": 98731.2226655068,
+      "value_per_share": 110.93395805113123,
+      "tv_pct_of_ev": 0.7471194997466412
+    }
+  },
+  "dcf_exit_method_value_per_share": 85.9803641759383,
+  "dcf_projections": {
+    "bear": {
+      "revenue_m": [
+        33669.579999999994,
+        34174.62369999999,
+        34858.11617399999,
+        35555.27849747999,
+        36266.384067429586
+      ],
+      "margin": [
+        0.18881647172313998,
+        0.185362353792355,
+        0.18190823586156998,
+        0.178454117930785,
+        0.175
+      ],
+      "fcf_m": [
+        5231.204439999999,
+        5215.237962199999,
+        5223.219486155997,
+        5229.434175885359,
+        5233.808165409429
+      ]
+    },
+    "base": {
+      "revenue_m": [
+        34333.02,
+        35706.3408,
+        37313.126136,
+        38992.216812119994,
+        40746.86656866539
+      ],
+      "margin": [
+        0.19281647172313998,
+        0.193362353792355,
+        0.19390823586157,
+        0.19445411793078501,
+        0.195
+      ],
+      "fcf_m": [
+        5444.148024,
+        5677.50710592,
+        5949.2897788896,
+        6234.035940536975,
+        6532.361944930363
+      ]
+    },
+    "bull": {
+      "revenue_m": [
+        34996.46,
+        37096.2476,
+        39322.022456000006,
+        41681.34380336001,
+        44182.22443156161
+      ],
+      "margin": [
+        0.19481647172313998,
+        0.19736235379235498,
+        0.19990823586157,
+        0.202454117930785,
+        0.205
+      ],
+      "fcf_m": [
+        5605.343288,
+        6017.2180225600005,
+        6458.338489430401,
+        6930.731427444034,
+        7436.561499457351
+      ]
+    }
+  },
+  "comps_summary": {
+    "peer_median_ev_ebitda_ex_block": 10.1,
+    "peer_median_ev_ebitda_all": 11.8,
+    "peer_median_ev_revenue_ex_block": 4.46,
+    "peer_median_ev_revenue_all": 3.545
+  },
+  "comps_valuation": {
+    "ev_ebitda_ex_block": 76.6932584269663,
+    "ev_ebitda_all": 89.2426966292135,
+    "ev_revenue_ex_block": 171.16382022471905,
+    "ev_revenue_all": 136.48634831460674
+  },
+  "comps_ebitda_margin_check": {
+    "XYZ": 0.06454248366013073,
+    "FI": 0.3968705547652916,
+    "GPN": 0.44243792325056436,
+    "ADYEN.AS": 0.525735294117647,
+    "PYPL": 0.19478209309220282
+  },
+  "precedent_valuation": {
+    "low": 64.88202247191012,
+    "high": 76.6932584269663,
+    "nuvei_reference": 105.48314606741573
+  },
+  "sources_uses": {
+    "sources": {
+      "New debt financing (reported)": 50000.0,
+      "Sponsor/strategic equity (Stripe + Advent + Block, reported combined)": 17000.0,
+      "Total sources": 67000.0
+    },
+    "uses": {
+      "Equity purchase price ($60.50 x ~890M fully diluted shares)": 53845.0,
+      "Refinancing of existing PayPal debt": 11600.0,
+      "Estimated transaction fees (assumption: 1.0% of deal value)": 538.45,
+      "Total uses": 65983.45
+    },
+    "cushion_m": 1016.5500000000029
+  },
+  "football_field": {
+    "DCF (bear-bull scenarios)": [
+      73.8519344355671,
+      110.93395805113123
+    ],
+    "Trading comps (EV/EBITDA, ex-Block vs all-peer)": [
+      76.6932584269663,
+      89.2426966292135
+    ],
+    "Precedent transactions (8.5x-10.1x bracket)": [
+      64.88202247191012,
+      76.6932584269663
+    ]
+  },
+  "offer_price": 60.5,
+  "current_price": 57.36,
+  "unaffected_price": 47.37,
+  "wacc_crossover_to_offer_price": 0.13400000000000004,
+  "reverse_dcf_unaffected_price": {
+    "unaffected_price": 47.37,
+    "implied_wacc": 0.16866938248276714,
+    "implied_const_revenue_growth": -0.11642543599009517,
+    "implied_terminal_margin": 0.08040427721105517
+  }
+}
