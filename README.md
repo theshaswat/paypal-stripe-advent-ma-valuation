@@ -1,3 +1,5 @@
+[![verify](https://github.com/theshaswat/paypal-stripe-advent-ma-valuation/actions/workflows/verify.yml/badge.svg)](https://github.com/theshaswat/paypal-stripe-advent-ma-valuation/actions/workflows/verify.yml)
+
 # PayPal — Fairness Valuation vs. the Reported Stripe/Advent Bid
 
 > **Is $60.50/share a fair price for PayPal?** No. Three independent methods — DCF, trading
@@ -108,6 +110,10 @@ presentation/        slide/summary materials
 
 ## How to run
 
+Requires **Python 3.9-3.12**. The pinned `numpy==2.0.2` publishes wheels up to
+cp312; on 3.13 pip falls back to compiling it from source and the build fails.
+CI runs 3.12.
+
 ```
 pip install -r requirements.txt
 python model/build_model.py        # regenerates data/final, outputs/tables, outputs/charts
@@ -141,3 +147,23 @@ re-run the script first if you change an assumption.
 - **This is a live situation.** PayPal's board is reported to meet around 2026-07-20. Price,
   terms, or the deal's existence could change before this analysis is read. Treat the
   2026-07-16 snapshot date on every market input as a hard boundary on relevance.
+
+## Licence
+
+The code — `model/build_model.py`, `presentation/build_deck.py`, `reports/build_memo.py` —
+is MIT, see [`LICENSE`](LICENSE), free to reuse with attribution. The written analysis in
+`reports/` and `presentation/` is the author's own work and is not covered by that grant;
+see [`NOTICE.md`](NOTICE.md).
+
+## Disclaimer
+
+Independent analytical exercise, not investment advice and not a recommendation to buy or
+sell any security. PayPal (NASDAQ: PYPL) is a live traded security and the transaction
+analysed here was unconfirmed reporting at the time of writing. Figures are point-in-time
+as at the 2026-07-16 close. The author holds no position.
+
+## Author
+
+Shaswat Sharma
+
+[shaswatsharma.work@gmail.com](mailto:shaswatsharma.work@gmail.com) · [LinkedIn](https://www.linkedin.com/in/shaswatsharma49)
