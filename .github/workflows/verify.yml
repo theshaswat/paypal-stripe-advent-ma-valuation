@@ -1,0 +1,41 @@
+name: verify
+
+# build_model.py is the source of truth for every number in the README: it reads
+# the committed inputs under data/processed and data/external and writes data/final
+# and outputs/tables. So the useful question is not "does it run" but "does it still
+# produce exactly what is committed" - if an assumption were edited without
+# regenerating, or a committed table hand-tweaked, the diff below catches it.
+#
+# The check covers the deterministic outputs only. Chart PNGs are excluded on
+# purpose: matplotlib's text rendering differs between macOS and Linux, so those
+# bytes would differ for reasons that say nothing about the analysis.
+#
+# Python is pinned to 3.12 because numpy 2.0.2 publishes wheels for cp39-cp312
+# and no further. On 3.13 pip falls back to compiling numpy from source, which
+# fails. See the requirements note in the README.
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install
+        run: pip install -r requirements.txt
+
+      - name: Rebuild the model from committed inputs
+        run: python model/build_model.py
+
+      - name: Committed outputs reproduce exactly
+        run: git diff --exit-code -- data/final outputs/tables
