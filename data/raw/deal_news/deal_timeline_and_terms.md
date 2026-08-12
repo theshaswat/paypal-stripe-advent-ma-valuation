@@ -46,3 +46,21 @@ Status as of 2026-07-16: **UNCONFIRMED by PayPal, Stripe, or Advent.** No 8-K, n
 - Total debt: $11.6B; cash+investments: $13.5B (period ended 2026-03-31) — consistent with the SEC-filings pull in paypal_financials_fy23_25_q126.md
 
 Sources: Reuters (via CNBC 2026-07-15, US News 2026-07-14), Axios 2026-07-15, Yahoo Finance 2026-07-15, Motley Fool 2026-07-15, Disruption Banking 2026-07-15, TechCrunch 2026-07-15, EBC Financial Group 2026-07-16, FX Leaders 2026-07-16, Tech Times 2026-07-15, Crowdfund Insider 2026-07, stockanalysis.com 2026-07-16, FRED (DGS10), Damodaran ERP data (via secondary synthesis).
+
+## Addendum — 2026-08-12 [REPORTED, post-snapshot]
+
+Everything above is frozen as of the original 2026-07-16 sourcing pull. This addendum records
+what happened next, for completeness; it is not incorporated into the model or valuation
+outputs, which remain a 2026-07-16 snapshot by design (see README.md "Update" section for the
+full reasoning on why tracking stops here).
+
+- **2026-07-20**: PayPal's board formally rejected the $60.50/share offer at a specially
+  convened meeting, calling it inadequate and pushing for a price closer to $70/share. Board has
+  engaged Goldman Sachs and Evercore. (Tech Times, 2026-07-20; ad-hoc-news, 2026-07-20)
+- **2026-07-27**: Analyst commentary reads the rejection as a negotiating position, not a final
+  refusal — consensus expectation is a revised bid in the mid-to-upper $60s. (Forbes, 2026-07-27)
+- **Early August 2026**: Regulatory/antitrust scrutiny of the merchant-infrastructure +
+  consumer-wallet overlap is reported as the more likely defining hurdle to closing, separate
+  from the price negotiation. (ION Analytics dealreporter, early Aug 2026)
+- **As of 2026-08-12**: no revised offer, signed agreement, or walk-away has been publicly
+  reported. Deal status remains open and unresolved beyond the above.

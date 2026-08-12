@@ -6,7 +6,9 @@
 > discount rate; justifying the $47.37 pre-news price requires ~17%. Full model, memo, and
 > board deck below — built in the 48 hours after Reuters broke the story.
 
-Status: live situation, unconfirmed deal terms. Last updated 2026-07-17 (market data as of 2026-07-16).
+Status: **closed, 2026-08-12.** Original valuation built 2026-07-17 (market data as of
+2026-07-16); the real-world outcome as of the closing date is recorded in the Update section
+below. Not tracked further past that date — see rationale there.
 
 ## Finding
 
@@ -56,6 +58,45 @@ assumption set and per-scenario projections are in `data/final/valuation_outputs
 The market is not pricing full deal certainty: the stock trades at $57.36, about 5% below the
 offer, reflecting regulatory and completion risk rather than doubt about whether $60.50 is a
 full price.
+
+## Update — 2026-08-12 (closing entry)
+
+This analysis was built as a 48-hour reaction to the 2026-07-14 Reuters report, priced against
+market data as of 2026-07-16. Below is what happened next, and why this repo stops tracking
+here rather than following the deal to its eventual resolution.
+
+**What happened [REPORTED]:**
+- **2026-07-20** — PayPal's board formally rejected the $60.50/share offer at a specially
+  convened meeting, telling Stripe and Advent the bid undervalues the company. The board is
+  reported to be pushing for a price closer to **$70/share** and has engaged Goldman Sachs and
+  Evercore to run the process. ([Tech Times](https://www.techtimes.com/articles/321005/20260720/paypal-board-rejects-53b-stripe-advent-offer-stablecoin-race-explains-why-next-move-matters.htm), [ad-hoc-news](https://www.ad-hoc-news.de/boerse/news/ueberblick/paypal-board-rejects-53-billion-stripe-advent-bid-pushing-for-higher/69808553))
+- Analyst consensus at the time read this as a negotiating position, not a final refusal — the
+  expected next move was a revised bid in the mid-to-upper $60s rather than a walkaway.
+  ([Forbes](https://www.forbes.com/sites/zennonkapron/2026/07/27/paypal-turned-down-53-billion-now-it-has-to-beat-it/))
+- **Early August 2026** — the most active new thread is regulatory, not price: antitrust
+  analysts are flagging the combined entity's merchant-infrastructure + consumer-wallet overlap
+  as the more likely defining hurdle to closing, independent of whatever price the two sides
+  agree on. ([ION Analytics](https://ionanalytics.com/insights/dealreporter/stripe-paypal-deal-would-likely-face-regulatory-test-over-payments-scale-data-concerns/))
+- As of this closing entry (2026-08-12), no revised offer, signed agreement, or walk-away has
+  been publicly reported. The deal remains open.
+
+**Why this counts as validation.** The board's own stated reasoning for rejecting $60.50 — that
+it doesn't reflect what management can create by completing its independent turnaround — is
+substantively the same argument this analysis makes: the offer sits below the standalone
+fair-value floor implied by DCF, trading comps, and precedent transactions ($64.88–$76.69
+across methods), and the board's reported $70 target sits inside that range. A real board, with
+access to non-public information this analysis never had, independently landed on the same
+conclusion using different inputs. That's about as strong a confirmation as a standalone
+fairness opinion built in 48 hours is going to get.
+
+**Why tracking stops here.** The deal's eventual resolution — final price if any, whether it
+survives antitrust review, whether it closes at all — is a different question from the one this
+repo set out to answer ("is $60.50 fair on standalone fundamentals?"). That question has been
+answered, and independently corroborated. Following the deal through a negotiation and
+regulatory process that could run into 2027 would turn a fairness opinion into an open-ended
+news desk, which isn't what this repo is for. This is a deliberate stopping point, not an
+abandoned thread — the 2026-07-16 market snapshot and 2026-08-12 outcome check are the two
+dates this analysis stands on.
 
 ## Methodology
 
@@ -138,6 +179,9 @@ re-run the script first if you change an assumption.
   (combined entity could approach ~65% of global online payment volume by some estimates) and
   a possible Braintree/Venmo divestiture requirement. None of that is reflected in the
   valuation methods above, which price the business, not the deal's probability of closing.
-- **This is a live situation.** PayPal's board is reported to meet around 2026-07-20. Price,
-  terms, or the deal's existence could change before this analysis is read. Treat the
-  2026-07-16 snapshot date on every market input as a hard boundary on relevance.
+- **This was a live situation when built, and is intentionally frozen.** The board rejected the
+  offer on 2026-07-20 (see Update above), but the deal itself remains open as of the 2026-08-12
+  closing date — no revised bid, agreement, or walkaway has been reported. This repo does not
+  track it further. Treat the 2026-07-16 snapshot date on every market input, and the 2026-08-12
+  date on the Update section, as hard boundaries on relevance — any reader checking this after
+  those dates should assume events have moved past both.
