@@ -40,7 +40,7 @@ Status as of 2026-07-16: **UNCONFIRMED by PayPal, Stripe, or Advent.** No 8-K, n
 
 ## Macro Inputs [CONFIRMED / third-party synthesis where noted]
 - 10-Year US Treasury yield: 4.58% (2026-07-14); range 4.55-4.62% in the surrounding week
-- Equity risk premium: Damodaran's July 2026 update cited in secondary sources as ~4.17%-4.45% (US mature-market implied ERP); primary Damodaran page not directly fetchable this session
+- Equity risk premium: Damodaran's July 2026 update cited in secondary sources as ~4.17%-4.45% (US mature-market implied ERP); primary Damodaran page not directly fetchable for this build
 
 ## PayPal Standalone Debt/Cash (cross-check vs SEC filings pull)
 - Total debt: $11.6B; cash+investments: $13.5B (period ended 2026-03-31) — consistent with the SEC-filings pull in paypal_financials_fy23_25_q126.md
